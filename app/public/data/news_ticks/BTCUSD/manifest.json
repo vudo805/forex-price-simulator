@@ -41,6 +41,12 @@
     "windowEndMs": 1793212200000,
     "tickCount": 5618
   },
+  "FOMC_2026-12-09": {
+    "eventMs": 1796842800000,
+    "windowStartMs": 1796842740000,
+    "windowEndMs": 1796844600000,
+    "tickCount": 92
+  },
   "NFP_2026-01-09": {
     "eventMs": 1767965400000,
     "windowStartMs": 1767965340000,

@@ -41,6 +41,12 @@
     "windowEndMs": 1793212200000,
     "tickCount": 3964
   },
+  "FOMC_2026-12-09": {
+    "eventMs": 1796842800000,
+    "windowStartMs": 1796842740000,
+    "windowEndMs": 1796844600000,
+    "tickCount": 9068
+  },
   "NFP_2026-01-09": {
     "eventMs": 1767965400000,
     "windowStartMs": 1767965340000,
@@ -172,5 +178,11 @@
     "windowStartMs": 1794317340000,
     "windowEndMs": 1794319200000,
     "tickCount": 7814
+  },
+  "CPI_2026-12-10": {
+    "eventMs": 1796909400000,
+    "windowStartMs": 1796909340000,
+    "windowEndMs": 1796911200000,
+    "tickCount": 9988
   }
 }
